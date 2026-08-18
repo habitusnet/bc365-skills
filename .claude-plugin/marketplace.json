@@ -1,0 +1,26 @@
+{
+  "name": "habitusnet-bc365",
+  "owner": {
+    "name": "habitusnet",
+    "url": "https://github.com/habitusnet"
+  },
+  "metadata": {
+    "description": "Skills für Microsoft Dynamics 365 Business Central von habitusnet.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "bc365-skills",
+      "source": "./",
+      "description": "Skills für Microsoft Dynamics 365 Business Central: Daten abfragen (bc-query), Umgebungen verwalten (bc-admin), Fehlermeldungen deuten (bc-diagnose).",
+      "version": "1.0.0",
+      "author": {
+        "name": "habitusnet",
+        "url": "https://github.com/habitusnet"
+      },
+      "homepage": "https://github.com/habitusnet/bc365-skills",
+      "keywords": ["business-central", "dynamics-365", "erp", "mcp"],
+      "category": "integration"
+    }
+  ]
+}
